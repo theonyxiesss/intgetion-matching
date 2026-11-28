@@ -1,6 +1,6 @@
 {
   "name": "@intgetion/matching",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Matching for INTGETION JOB LIST: candidate-job scoring with explanations, the match feed, dismissals and the recalculation queue.",
   "license": "UNLICENSED",
   "type": "module",
@@ -18,17 +18,17 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.3.1",
+    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.0",
     "drizzle-orm": "^0.45.3",
     "pino": "10.4.0",
     "postgres": "^3.4.9",
     "tsx": "^4.20.0",
     "zod": "^4.6.5",
-    "@intgetion/candidates": "github:theonyxiesss/intgetion-candidates#v0.1.1",
-    "@intgetion/taxonomy": "github:theonyxiesss/intgetion-taxonomy#v0.3.0",
-    "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.1",
-    "@intgetion/applications": "github:theonyxiesss/intgetion-applications#v0.1.1",
-    "@intgetion/users": "github:theonyxiesss/intgetion-users#v0.1.1"
+    "@intgetion/candidates": "github:theonyxiesss/intgetion-candidates#v0.1.2",
+    "@intgetion/taxonomy": "github:theonyxiesss/intgetion-taxonomy#v0.3.1",
+    "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.4",
+    "@intgetion/applications": "github:theonyxiesss/intgetion-applications#v0.1.2",
+    "@intgetion/users": "github:theonyxiesss/intgetion-users#v0.1.2"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
